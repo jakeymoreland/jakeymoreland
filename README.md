@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Jake Moreland 👋</h1>
 
-<p align="center"><b>Full-stack dev</b> who dabbles a little too hard in design. Always building, soon to be shipping. 🚀</p>
+<p align="center"><b>Full-stack dev</b> who dabbles a little too hard in design. Always building and shipping. 🚀</p>
 
 <p align="center">
   <a href="https://gridvert.com">
@@ -34,9 +34,6 @@ Live at **[gridvert.com](https://gridvert.com)**, keep your eyes peeled. 👀
 
 ## 🚀 Other things I've shipped
 
-- 🎰 **[PokieMate](https://pokiemate.com.au)** find pokie venues and go live, in the iOS and Android apps
-- 🎮 **[PlunderCore](https://plundercore.com)** my custom gaming community
-- 🍺 **[Ultimate Pub Crawl](https://ultimatepubcrawl.com.au)** pub golf, crawls and chaos. Sign up today!
 - 🏢 **[Initial Studios](https://initialstudios.com.au)** the studio behind it all
 - 🤙 **[burgermancan.com](https://burgermancan.com)** this is also me, enjoy that one
 
