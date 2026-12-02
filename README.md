@@ -6,7 +6,6 @@ I'm a senior React Native and full-stack engineer in Melbourne. I've been buildi
 
 - **[PokieMate](https://pokiemate.com.au/)** is an app for Australian pokie players. People stream their sessions, chat and report the jackpots they spot at local venues.
 - **[GridVert](https://gridvert.com)** lets streamers sell ad space on their broadcasts. Brands book directly and track scans of their QR codes. Streamers get paid through Stripe Connect.
-- **[15secs](https://15secs.initialstudios.workers.dev)** handles one-to-one video calls and one-to-many broadcasts on Cloudflare Workers.
 
 ## What I work with
 
