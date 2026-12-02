@@ -1,50 +1,21 @@
-<h1 align="center">Hey, I'm Jake Moreland 👋</h1>
+# Jake Moreland
 
-<p align="center"><b>Full-stack dev</b> who dabbles a little too hard in design. Always building and shipping. 🚀</p>
+I'm a senior React Native and full-stack engineer in Melbourne. I've been building apps for 15+ years and have worked with NAB, AKQA, Monash and hundreds of Australian businesses. I've run [Initial Studios](https://initialstudios.com.au) since 2015.
 
-<p align="center">
-  <a href="https://gridvert.com">
-    <img src="assets/gridvert-og.png" alt="GridVert: the advertising layer for creator-owned live media" width="100%">
-  </a>
-</p>
+## Things I've shipped
 
-## 🟩 Right now I'm building [GridVert](https://gridvert.com)
+- **[PokieMate](https://pokiemate.com.au/)** is an app for Australian pokie players. People stream their sessions, chat and report the jackpots they spot at local venues.
+- **[GridVert](https://gridvert.com)** lets streamers sell ad space on their broadcasts. Brands book directly and track scans of their QR codes. Streamers get paid through Stripe Connect.
+- **[15secs](https://15secs.initialstudios.workers.dev)** handles one-to-one video calls and one-to-many broadcasts on Cloudflare Workers.
 
-> **Your stream is ad space. Now get paid for it.**
+## What I work with
 
-GridVert turns any livestream into a grid of bookable ad zones. Streamers lay out their screen, set their own tier prices, and brands book the blocks directly. No agency, no middlemen, no work. It just earns while you stream.
+On mobile I use TypeScript and React Native, both with Expo and in bare React Native projects. On the web I use React Router for server-side rendering on Cloudflare Workers, with Durable Objects and D1.
 
-- ⚡ Self-serve livestream ad exchange across every platform, Twitch, Kick, YouTube, Rumble, TikTok, X, Facebook and Instagram
-- 🟦🟩🟨🟥 Price your own grid, tier by tier
-- 📷 Tracked QR ads with real per-stream scan attribution
-- 💸 Hands-off payouts, cards via Stripe and crypto via custom on-chain escrow
+I've also built streaming features with WebRTC and WebSockets, added retrieval-augmented generation to apps and automated workflows with Google ADK.
 
-Live at **[gridvert.com](https://gridvert.com)**, keep your eyes peeled. 👀
+## Work
 
-## 🛠️ Stack of choice
+I'm open to forward deployed engineer roles and senior React Native or full-stack roles. Contract or permanent suits me. I can work remotely within Australia or hybrid in Melbourne.
 
-![React Router 7](https://img.shields.io/badge/React_Router_7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-## 🚀 Other things I've shipped
-
-- 🏢 **[Initial Studios](https://initialstudios.com.au)** the studio behind it all
-- 🤙 **[burgermancan.com](https://burgermancan.com)** this is also me, enjoy that one
-
----
-
-## 💼 If you'd like to hire me
-
-Open to select freelance and contract work through **[Initial Studios](https://initialstudios.com.au)**. Full-stack builds, slick product design, and shipping things end to end.
-
-📬 Give us a shout at **[jake@initialstudios.com.au](mailto:jake@initialstudios.com.au)** and let's build something.
-
----
-
-<p align="center">Cheer big ears ✌️</p>
+[jake@initialstudios.com.au](mailto:jake@initialstudios.com.au) · [jakemoreland.com](https://jakemoreland.com) · [@jakeymoreland on X](https://x.com/jakeymoreland)
